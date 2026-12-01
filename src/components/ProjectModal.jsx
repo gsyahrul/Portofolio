@@ -55,7 +55,7 @@ export default function ProjectModal({ project, labels, onClose }) {
             </div>
             <h3
               id="project-modal-title"
-              className="mt-2 text-xl font-bold tracking-tight text-white sm:text-2xl"
+              className="mt-2 font-neon text-xl tracking-wide text-white text-glow-pink sm:text-2xl"
             >
               {project.title}
             </h3>
@@ -94,7 +94,7 @@ export default function ProjectModal({ project, labels, onClose }) {
           {/* Problem & Solution */}
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
             <div className="rounded-xl border border-[#F472B6]/35 bg-[#4C1D95]/70 p-4">
-              <div className="flex items-center gap-2 text-sm font-bold text-white">
+              <div className="flex items-center gap-2 font-neon text-sm tracking-wide text-white">
                 <Target className="h-4 w-4 text-[#FF2E93]" aria-hidden="true" />
                 <span>{labels.problem}</span>
               </div>
@@ -104,7 +104,7 @@ export default function ProjectModal({ project, labels, onClose }) {
             </div>
 
             <div className="rounded-xl border border-[#F472B6]/35 bg-[#4C1D95]/70 p-4">
-              <div className="flex items-center gap-2 text-sm font-bold text-white">
+              <div className="flex items-center gap-2 font-neon text-sm tracking-wide text-white">
                 <Wrench className="h-4 w-4 text-[#FB923C]" aria-hidden="true" />
                 <span>{labels.solution}</span>
               </div>
@@ -116,7 +116,7 @@ export default function ProjectModal({ project, labels, onClose }) {
 
           {/* Testing & Validation */}
           <div className="rounded-xl border border-[#A855F7]/45 bg-[#4C1D95]/80 p-4">
-            <div className="flex items-center gap-2 text-sm font-bold text-white">
+            <div className="flex items-center gap-2 font-neon text-sm tracking-wide text-white">
               <FlaskConical className="h-4 w-4 text-[#F9A8D4]" aria-hidden="true" />
               <span>{labels.testing}</span>
             </div>
@@ -127,7 +127,7 @@ export default function ProjectModal({ project, labels, onClose }) {
 
           {/* Key Outcomes */}
           <div className="rounded-xl border border-[#FB923C]/50 bg-gradient-to-r from-[#FF2E93]/25 via-[#EC4899]/20 to-[#FB923C]/25 p-5">
-            <div className="flex items-center gap-2 text-sm font-bold text-white">
+            <div className="flex items-center gap-2 font-neon text-sm tracking-wide text-white">
               <CheckCircle2 className="h-4 w-4 text-[#FDBA74]" aria-hidden="true" />
               <span>{labels.outcomes}</span>
             </div>

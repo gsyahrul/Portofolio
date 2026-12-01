@@ -40,7 +40,7 @@ export default function HeroSection({ copy }) {
       <div className="relative mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
         <div className="max-w-4xl">
           {/* Status Badge + Location */}
-          <div className="mb-6 flex flex-wrap items-center gap-3">
+          <div className="mb-5 flex flex-wrap items-center gap-3">
             <div className="inline-flex items-center gap-2.5 rounded-full border border-[#F472B6]/55 bg-[#5B21B6]/70 px-3.5 py-1.5 backdrop-blur-sm">
               <span className="relative flex h-2.5 w-2.5" aria-hidden="true">
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#FB923C] opacity-80" />
@@ -57,8 +57,13 @@ export default function HeroSection({ copy }) {
             </span>
           </div>
 
-          {/* Headline */}
-          <h1 className="text-3xl font-extrabold tracking-tight text-white drop-shadow-sm sm:text-5xl sm:leading-[1.12]">
+          {/* Vice City Script Tagline */}
+          <p className="font-script text-2xl text-[#FDBA74] text-glow-sunset sm:text-3xl">
+            Portfolio
+          </p>
+
+          {/* Headline (Tilt Neon Display) */}
+          <h1 className="mt-2 font-neon text-3xl tracking-wide text-white text-glow-pink sm:text-5xl sm:leading-[1.14]">
             {copy.headline}
           </h1>
 
@@ -77,7 +82,7 @@ export default function HeroSection({ copy }) {
           <div className="mt-8 flex flex-wrap items-center gap-3.5">
             <a
               href="#projects"
-              className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-[#FF2E93] via-[#F43F5E] to-[#FB923C] px-5 py-3 text-sm font-semibold text-white shadow-neon-pink transition-all hover:brightness-110"
+              className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-[#FF2E93] via-[#F43F5E] to-[#FB923C] px-5 py-3 font-neon text-sm tracking-wide text-white shadow-neon-pink transition-all hover:brightness-110"
             >
               <span>{copy.ctaPrimary}</span>
               <ArrowDownRight className="h-4 w-4" aria-hidden="true" />
@@ -87,7 +92,7 @@ export default function HeroSection({ copy }) {
               href={CONTACT_LINKS.linkedinUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-lg border border-[#F472B6]/60 bg-[#5B21B6]/75 px-5 py-3 text-sm font-semibold text-white backdrop-blur-sm transition-all hover:border-[#FB923C] hover:bg-[#FF2E93]/30 hover:shadow-neon-sunset"
+              className="inline-flex items-center gap-2 rounded-lg border border-[#F472B6]/60 bg-[#5B21B6]/75 px-5 py-3 font-neon text-sm tracking-wide text-white backdrop-blur-sm transition-all hover:border-[#FB923C] hover:bg-[#FF2E93]/30 hover:shadow-neon-sunset"
             >
               <span>{copy.ctaSecondary}</span>
               <ArrowUpRight className="h-4 w-4 text-[#FDBA74]" aria-hidden="true" />
@@ -105,7 +110,7 @@ export default function HeroSection({ copy }) {
                 className="group rounded-xl border border-[#F472B6]/35 bg-[#5B21B6]/75 p-5 backdrop-blur-md transition-all hover:border-[#FB923C] hover:bg-[#6D28D9]/85 hover:shadow-neon-pink"
               >
                 <div className="flex items-center justify-between">
-                  <span className="bg-gradient-to-r from-[#F9A8D4] via-[#FF2E93] to-[#FDBA74] bg-clip-text font-mono text-xl font-bold tracking-tight text-transparent sm:text-2xl">
+                  <span className="bg-gradient-to-r from-[#F9A8D4] via-[#FF2E93] to-[#FDBA74] bg-clip-text font-gta text-2xl tracking-wider text-transparent sm:text-3xl">
                     {metric.value}
                   </span>
                   <span className="flex h-9 w-9 items-center justify-center rounded-lg border border-[#FF2E93]/40 bg-[#701A75]/70 text-[#FDBA74] transition-colors group-hover:border-[#FB923C] group-hover:bg-gradient-to-br group-hover:from-[#FF2E93] group-hover:to-[#FB923C] group-hover:text-white">

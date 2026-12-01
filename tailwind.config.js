@@ -17,6 +17,10 @@ export default {
       fontFamily: {
         sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif'],
         mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+        gta: ['"Pricedown Bl"', '"Pricedown"', '"Tilt Neon"', 'sans-serif'],
+        neon: ['"Tilt Neon"', '"Plus Jakarta Sans"', 'sans-serif'],
+        script: ['"Yellowtail"', 'cursive'],
+        deco: ['"Poiret One"', '"Tilt Neon"', 'sans-serif'],
       },
       boxShadow: {
         'neon-pink': '0 10px 30px -5px rgba(255, 46, 147, 0.45)',

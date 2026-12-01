@@ -56,7 +56,7 @@ export default function ContactFooterSection({ copy }) {
                 </span>
               </div>
 
-              <h2 className="mt-5 text-2xl font-bold tracking-tight text-white sm:text-4xl">
+              <h2 className="mt-5 font-neon text-2xl tracking-wide text-white text-glow-pink sm:text-4xl">
                 {copy.title}
               </h2>
 
@@ -171,9 +171,9 @@ export default function ContactFooterSection({ copy }) {
 
         {/* Minimalist Footer */}
         <div className="mt-10 flex flex-col items-center justify-between gap-3 border-t border-[#A855F7]/40 py-8 text-center sm:flex-row sm:text-left">
-          <div className="flex items-center gap-2 font-mono text-xs font-semibold text-white">
-            <span>
-              SG<span className="text-[#FB923C]">.</span>
+          <div className="flex items-center gap-2 text-xs text-[#F3E8FF]">
+            <span className="font-gta text-lg tracking-wider text-white">
+              Syahrul Gunawan
             </span>
             <span className="text-[#F472B6]">|</span>
             <span className="font-sans font-medium text-[#F3E8FF]">{copy.footerText}</span>

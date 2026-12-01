@@ -25,10 +25,10 @@ export default function ProjectsSection({ copy }) {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
           <div className="max-w-2xl">
-            <p className="font-mono text-xs font-semibold uppercase tracking-wider text-[#FDBA74]">
+            <p className="font-script text-2xl text-[#FDBA74] text-glow-sunset">
               {copy.eyebrow}
             </p>
-            <h2 className="mt-2 text-2xl font-bold tracking-tight text-white sm:text-3xl">
+            <h2 className="mt-1 font-neon text-2xl tracking-wide text-white text-glow-pink sm:text-3xl">
               {copy.title}
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-[#F3E8FF] sm:text-base">
@@ -51,7 +51,7 @@ export default function ProjectsSection({ copy }) {
                   role="tab"
                   aria-selected={isActive}
                   onClick={() => setActiveFilter(filter.key)}
-                  className={`rounded-lg px-3.5 py-2 text-xs font-semibold transition-all sm:text-sm ${
+                  className={`rounded-lg px-3.5 py-2 font-neon text-xs tracking-wide transition-all sm:text-sm ${
                     isActive
                       ? 'bg-gradient-to-r from-[#FF2E93] to-[#FB923C] text-white shadow-neon-pink'
                       : 'text-[#F3E8FF] hover:bg-[#6D28D9] hover:text-white'
@@ -86,7 +86,7 @@ export default function ProjectsSection({ copy }) {
                     </span>
                   </div>
 
-                  <h3 className="mt-4 text-lg font-bold tracking-tight text-white transition-colors group-hover:text-[#FDBA74] sm:text-xl">
+                  <h3 className="mt-4 font-neon text-lg tracking-wide text-white transition-colors group-hover:text-[#FDBA74] sm:text-xl">
                     {project.title}
                   </h3>
 
@@ -107,7 +107,7 @@ export default function ProjectsSection({ copy }) {
                     ))}
                   </div>
 
-                  <div className="mt-5 flex items-center justify-between border-t border-[#A855F7]/40 pt-4 text-xs font-semibold text-[#F9A8D4] group-hover:text-[#FDBA74]">
+                  <div className="mt-5 flex items-center justify-between border-t border-[#A855F7]/40 pt-4 font-neon text-xs tracking-wide text-[#F9A8D4] group-hover:text-[#FDBA74]">
                     <span>{copy.inspectButton}</span>
                     <ArrowUpRight
                       className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"

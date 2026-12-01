@@ -14,10 +14,10 @@ export default function CapabilitiesSection({ copy }) {
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
-          <p className="font-mono text-xs font-semibold uppercase tracking-wider text-[#FDBA74]">
+          <p className="font-script text-2xl text-[#FDBA74] text-glow-sunset">
             {copy.eyebrow}
           </p>
-          <h2 className="mt-2 text-2xl font-bold tracking-tight text-white sm:text-3xl">
+          <h2 className="mt-1 font-neon text-2xl tracking-wide text-white text-glow-pink sm:text-3xl">
             {copy.title}
           </h2>
           <p className="mt-3 text-sm leading-relaxed text-[#F3E8FF] sm:text-base">
@@ -43,7 +43,7 @@ export default function CapabilitiesSection({ copy }) {
                     </span>
                   </div>
 
-                  <h3 className="mt-5 text-lg font-bold tracking-tight text-white">
+                  <h3 className="mt-5 font-neon text-lg tracking-wide text-white">
                     {item.title}
                   </h3>
                   <p className="mt-3 text-sm leading-relaxed text-[#FDF4FF]/90">

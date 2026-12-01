@@ -8,10 +8,10 @@ export default function ExperienceSection({ copy }) {
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
-          <p className="font-mono text-xs font-semibold uppercase tracking-wider text-[#FDBA74]">
+          <p className="font-script text-2xl text-[#FDBA74] text-glow-sunset">
             {copy.eyebrow}
           </p>
-          <h2 className="mt-2 text-2xl font-bold tracking-tight text-white sm:text-3xl">
+          <h2 className="mt-1 font-neon text-2xl tracking-wide text-white text-glow-pink sm:text-3xl">
             {copy.title}
           </h2>
           <p className="mt-3 text-sm leading-relaxed text-[#F3E8FF] sm:text-base">
@@ -51,7 +51,7 @@ export default function ExperienceSection({ copy }) {
                         <Briefcase className="h-3 w-3 text-[#FDBA74]" aria-hidden="true" />
                         {item.type}
                       </span>
-                      <h3 className="mt-2.5 text-lg font-bold tracking-tight text-white">
+                      <h3 className="mt-2.5 font-neon text-lg tracking-wide text-white">
                         {item.role}
                       </h3>
                       <p className="text-sm font-semibold text-[#FDBA74]">
